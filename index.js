@@ -18,6 +18,7 @@ const run = async()=> {
     const database = client.db("simpleCrud");
      const userCollection = database.collection("users");
 
+     //data load in database
      app.get('/users',async(req,res)=>{
       const cursor = userCollection.find();
       const result = await cursor.toArray();
